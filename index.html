@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>4a6f62</title>
-<meta name="description" content="4a6f62: offensive security, retro horror Let's Plays, indie games, and Smiles the Unalive, a chaotic undead paladin.">
+<meta name="description" content="4a6f62: offensive security, retro horror Let's Plays, indie games, and my D&amp;D characters: Snag, and Smiles the Unalive.">
 <link rel="icon" type="image/png" href="/assets/smiles-token.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -718,6 +718,13 @@
   .pill.wip { color: var(--amber); border-color: var(--amber); }
   .game .btn { margin-top: 10px; align-self: flex-start; }
 
+  /* ---------- Snag ---------- */
+  #snag { --section-accent: var(--amber); }
+  #snag .portrait img { filter: drop-shadow(0 0 18px color-mix(in srgb, var(--amber) 35%, transparent)); }
+  #snag .portrait .cap { display: block; margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--muted); }
+  #snag .vitals b { color: var(--amber); }
+  #snag .sheet dt { color: var(--amber); }
+
   /* ---------- Smiles ---------- */
   #smiles { --section-accent: var(--ghost); }
   .smiles-grid {
@@ -972,7 +979,7 @@
         <button type="button" data-cmd="help">help</button>
         <button type="button" data-cmd="achievements">achievements</button>
         <button type="button" data-cmd="ls games">ls games</button>
-        <button type="button" data-cmd="smiles">smiles</button>
+        <button type="button" data-cmd="snag">snag</button>
         <button type="button" data-cmd="roll d20">roll d20</button>
         <button type="button" data-cmd="hack">hack</button>
       </div>
@@ -984,10 +991,11 @@
       <a href="#career"><span class="n">02</span> career</a>
       <a href="#security"><span class="n">03</span> security</a>
       <a href="#games"><span class="n">04</span> games</a>
-      <a href="#smiles"><span class="n">05</span> smiles</a>
-      <a href="#dnd"><span class="n">06</span> tabletop</a>
-      <a href="#youtube"><span class="n">07</span> youtube</a>
-      <a href="#contact"><span class="n">08</span> contact</a>
+      <a href="#snag"><span class="n">05</span> snag</a>
+      <a href="#smiles"><span class="n">06</span> smiles</a>
+      <a href="#dnd"><span class="n">07</span> tabletop</a>
+      <a href="#youtube"><span class="n">08</span> youtube</a>
+      <a href="#contact"><span class="n">09</span> contact</a>
     </nav>
   </header>
 
@@ -1217,12 +1225,44 @@
     </div>
   </section>
 
+  <!-- ============ SNAG ============ -->
+  <section id="snag">
+    <p class="cmd"><span class="sigil">$</span> whoami --at-the-table</p>
+    <div class="accent-bar"></div>
+    <h2>Snag</h2>
+    <p class="lead">My new D&amp;D character. Smiles still runs the Grinning Spire and stars in my games, but at the table, it's Snag now.</p>
+
+    <div class="smiles-grid">
+      <div class="portrait">
+        <img src="/assets/snag.webp" alt="Snag: a grey-skinned, crouching creature with pointed ears, long black hair, yellow eyes and a wide grin full of sharp teeth, in a patched fur coat with a bone pendant and a whistle on his wrist, framed in a mossy stone ring" width="640" height="640" id="snagImg" title="don't poke this one">
+        <span class="cap">./snag.webp</span>
+      </div>
+
+      <div class="sheet" aria-label="Snag, what we know so far">
+        <div class="sh-head">
+          <div class="sh-name">Snag</div>
+          <div class="sh-sub">character sheet still being rolled</div>
+        </div>
+        <div class="sh-body">
+          <dl>
+            <dt>Grin</dt><dd>too many teeth, all of them sharp</dd>
+            <dt>Eyes</dt><dd>yellow, and watching you</dd>
+            <dt>Coat</dt><dd>fur, stitched together from several other fur coats</dd>
+            <dt>Gear</dt><dd>a bone on a cord, a whistle and a red ribbon on one wrist, beads on the other</dd>
+            <dt>Hair</dt><dd>long, black, with an arrow stuck in it he hasn't noticed yet</dd>
+          </dl>
+          <p class="small" style="margin:0; color:var(--muted);">Class, backstory and stats: coming soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ SMILES ============ -->
   <section id="smiles">
     <p class="cmd"><span class="sigil">$</span> sudo -u smiles cat /etc/alter-ego</p>
     <div class="accent-bar"></div>
     <h2>Smiles the Unalive</h2>
-    <p class="lead">My D&amp;D character and alter ego. Once a noble paladin, he picked up a cursed amulet, became a living skeleton and gave up his old oaths for the Oath of Chaos. He now runs the Grinning Spire, hands out impossible quests and bizarre chicken-themed magic items, and pays in Fabulous Feat Stamps™. He plays with his enemies instead of killing them. A defeated foe gets a joke, not a killing blow.</p>
+    <p class="lead">My first D&amp;D character, and still my alter ego. Once a noble paladin, he picked up a cursed amulet, became a living skeleton and gave up his old oaths for the Oath of Chaos. He now runs the Grinning Spire, hands out impossible quests and bizarre chicken-themed magic items, and pays in Fabulous Feat Stamps™. He plays with his enemies instead of killing them. A defeated foe gets a joke, not a killing blow.</p>
     <p class="lead">He was born at the office. I'd never played D&amp;D, said so out loud, and a colleague was immediately on board. That one session became a Friday-night tradition at Parell, and when I was stuck at home after a bike crash, the get-well cake had Smiles on it. <a href="https://parell.nl/van-informatiebeveiliging-tot-dungeons-dragons-zo-ziet-echt-werkplezier-eruit-voor-job/" target="_blank" rel="noopener">Read the interview</a> (in Dutch).</p>
 
     <div class="smiles-grid">
@@ -1376,8 +1416,8 @@
 </div>
 
 <div class="peek" id="peek" aria-hidden="true">
-  <span class="say">MYAAH!</span>
-  <img src="/assets/smiles-token.png" alt="" width="256" height="256">
+  <span class="say" id="peekSay">MYAAH!</span>
+  <img src="/assets/smiles-token.png" alt="" width="256" height="256" id="peekImg">
 </div>
 
 <script>
@@ -1392,13 +1432,16 @@
   //   { tag: 'sec', title: 'OSCP', desc: 'Offensive Security Certified Professional.', rarity: 'legendary', when: '2025' },
   //   { tag: 'sec', title: 'HTB: Pro Hacker', desc: 'Reached Pro Hacker rank on Hack The Box.', rarity: 'epic', when: '2026' },
   var ACHIEVEMENTS = [
-    { tag: 'game', title: 'Raised the Scourge', when: '2026 · new', date: '2026-11-11',
+    { tag: 'sec', title: 'Domain Admin', when: '2026 · new', date: '2026-12-14',
+      desc: 'Took an internal pentest all the way to Domain Admin. The client stays anonymous; the details stay in the report.',
+      rarity: 'legendary' },
+    { tag: 'game', title: 'Raised the Scourge', when: '2026', date: '2026-11-11',
       desc: 'Released <a href="https://github.com/4a6f62/war1gus-scourge" target="_blank" rel="noopener">Scourge</a>, a mod that adds a third, undead race to Warcraft: Orcs &amp; Humans (via War1gus), with a 12-mission campaign. The one I wanted as a kid.',
       rarity: 'epic' },
     { tag: 'game', title: 'Shipped: Return to Bonkey Island', when: '2026', date: '2026-10-11',
       desc: 'Released <a href="https://4a6f62.itch.io/return-to-bonkey-island" target="_blank" rel="noopener">Return to Bonkey Island: a whale of a weekend</a>, a classic nine-verb point-and-click with paper puppets, insult sword fighting and, yes, a whale.',
       rarity: 'epic' },
-    { tag: 'sec', title: 'MXDR testing', when: '2026 · new', date: '2026-11-03',
+    { tag: 'sec', title: 'MXDR testing', when: '2026', date: '2026-11-03',
       desc: 'Putting Managed Extended Detection &amp; Response (MXDR) services to the test: simulating real attacks to see whether the SOC actually detects, escalates and responds. Red team vs. the night shift.',
       rarity: 'legendary' },
     { tag: 'sec', title: 'HTB Academy: six badges deep', when: '2026', date: '2026-10-29',
@@ -1612,6 +1655,12 @@
     butterflies(e.clientX, e.clientY, 6);
   });
 
+  var snagImg = $('#snagImg');
+  snagImg.addEventListener('click', function () {
+    snagImg.classList.remove('cackle'); void snagImg.offsetWidth; snagImg.classList.add('cackle');
+    myaah('snag');
+  });
+
   // ---------- dice ----------
   var ENTROPY = [
     ['Entropic Backlash', 'Violent magic tears outward. You and the target both take necrotic damage.'],
@@ -1684,7 +1733,11 @@
   // ---------- Smiles peek (Konami / myaah) ----------
   var peek = $('#peek');
   var peekTimer;
-  function myaah() {
+  var peekImg = $('#peekImg'), peekSay = $('#peekSay');
+  function myaah(who) {
+    var snag = who === 'snag';
+    peekImg.src = snag ? '/assets/snag-token.png' : '/assets/smiles-token.png';
+    peekSay.textContent = snag ? '*sniff*' : 'MYAAH!';
     peek.classList.add('show');
     clearTimeout(peekTimer);
     peekTimer = setTimeout(function () { peek.classList.remove('show'); }, 2600);
@@ -1804,6 +1857,7 @@
         '  whoami          who is this',
         '  achievements    cat achievements.log',
         '  ls games        what\'s in ~/games',
+        '  snag            meet the new character',
         '  smiles          meet the alter ego',
         '  cat me.jpg      the real me (ish)',
         '  quote           Smiles says something',
@@ -1817,7 +1871,7 @@
         '  roll20          tabletop stats',
         '  htb             hack the box badges',
         '  press           where I\'ve been written up',
-        '  goto &lt;section&gt;  achievements|career|security|games|smiles|dnd|youtube|contact',
+        '  goto &lt;section&gt;  achievements|career|security|games|snag|smiles|dnd|youtube|contact',
         '  theme           cycle dark/light/auto',
         '  socials         where to find me',
         '  clear           clear the screen',
@@ -1854,7 +1908,7 @@
         });
         line('<span class="dim">→ all games: <a href="https://4a6f62.itch.io" target="_blank" rel="noopener">4a6f62.itch.io</a></span>');
       } else if (target === '' || target === '.') {
-        line('<span class="vio">achievements/</span>  <span class="vio">career/</span>  <span class="vio">security/</span>  <span class="vio">games/</span>  <span class="vio">smiles/</span>  <span class="vio">dnd/</span>  <span class="vio">youtube/</span>  about.txt  contact.txt  me.jpg  <span class="dim">.secret</span>');
+        line('<span class="vio">achievements/</span>  <span class="vio">career/</span>  <span class="vio">security/</span>  <span class="vio">games/</span>  <span class="vio">snag/</span>  <span class="vio">smiles/</span>  <span class="vio">dnd/</span>  <span class="vio">youtube/</span>  about.txt  contact.txt  me.jpg  <span class="dim">.secret</span>');
       } else if (target === '.old_websites') {
         line('<span class="dim">total 5 · last modified 2004</span>');
         line('index.htm  under_construction.gif  guestbook.cgi  visitor_counter.txt  <span class="vio">frames/</span>');
@@ -1889,6 +1943,15 @@
         '<span class="dim">"' + esc(strip(QUOTES[qi]).replace(/^"|"$/g, '')) + '"</span>'
       ]);
       goTo('smiles');
+    },
+    snag: function () {
+      lines([
+        '<span class="warn">Snag</span>  · class, level and stats: still being rolled',
+        'grey skin · yellow eyes · a grin with too many teeth',
+        '<span class="dim">he is closer than you think.</span>'
+      ]);
+      myaah('snag');
+      goTo('snag');
     },
     quote: function () { line('<span class="ok">smiles&gt;</span> ' + esc(nextQuote())); },
     butterfly: function () {
@@ -1957,7 +2020,7 @@
     },
     rm: function () { line('rm: permission denied. The Spire repairs itself anyway.', 'err'); },
     goto: function (args) {
-      var map = { achievements: 'achievements', career: 'career', cv: 'career', security: 'security', games: 'games', smiles: 'smiles', dnd: 'dnd', tabletop: 'dnd', youtube: 'youtube', contact: 'contact', about: 'about' };
+      var map = { achievements: 'achievements', career: 'career', cv: 'career', security: 'security', games: 'games', smiles: 'smiles', snag: 'snag', dnd: 'dnd', tabletop: 'dnd', youtube: 'youtube', contact: 'contact', about: 'about' };
       var id = map[(args[0] || '').toLowerCase()];
       if (id) { line('→ ' + id, 'dim'); goTo(id); } else line('goto: unknown section. try: ' + Object.keys(map).join(', '), 'err');
     },
@@ -2136,6 +2199,12 @@
   } catch (e) {}
 })();
 </script>
+
+<!-- Visitor counter: GoatCounter. No cookies, no stored IP addresses. Skipped when the browser sends Do Not Track or Global Privacy Control. -->
+<script>
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) window.goatcounter = { no_onload: true };
+</script>
+<script data-goatcounter="https://smiles.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 </body>
 </html>
