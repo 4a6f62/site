@@ -1244,7 +1244,7 @@
       <div class="sheet" aria-label="Snag character sheet">
         <div class="sh-head">
           <div class="sh-name">Snag</div>
-          <div class="sh-sub">Grave Ghoul · Barbarian 3 / Fighter 4 (Battle Master) · level 7</div>
+          <div class="sh-sub">Grave Ghoul · Barbarian 3 (Path of the Zealot) / Fighter 4 (Battle Master) · level 7</div>
         </div>
         <div class="sh-body">
           <dl>
@@ -1254,7 +1254,7 @@
             <dt>Grin</dt><dd>too many teeth, all of them sharp</dd>
             <dt>Coat</dt><dd>used to be several other coats, no two patches the same</dd>
             <dt>Gear</dt><dd>a bone on a cord, a whistle, a red ribbon on one wrist, beads on the other</dd>
-            <dt>Hair</dt><dd>long, black, with an arrow stuck in it. Don't be the one to mention it.</dd>
+            <dt>Hair</dt><dd>long, black, with a stalk of hay stuck in it. Don't be the one to mention it.</dd>
           </dl>
         </div>
       </div>
@@ -1264,7 +1264,7 @@
     <div class="story">
       <p>Nobody agrees on where Snag came from, and Snag isn't much help on the subject. Ask him and you'll get a grin, too many teeth, all of them sharp, and a story that changes every time. He was found. He wandered in. He crawled up out of cold ground one morning and decided the world above was more interesting.</p>
       <p>He turned up at the edge of things one cold season, a grey thing that had been following the road a while before anyone caught him at it, wearing a coat that used to be several other coats, no two patches the same. He sleeps where it's quiet: the treeline, the churchyard wall, the room everyone swears is haunted. He'll tell you it isn't. He'd know.</p>
-      <p>He carries odd things and treats them like treasure. A bone on a cord he taps against his teeth when he's thinking. A whistle he blows now and then, low and brief, and once in a while something out in the dark answers it. A red ribbon knotted tight on one wrist that he checks without seeming to, beads on the other. There's an arrow stuck in his long black hair he hasn't noticed yet, or noticed long ago and kept. Don't be the one to mention it.</p>
+      <p>He carries odd things and treats them like treasure. A bone on a cord he taps against his teeth when he's thinking. A whistle he blows now and then, low and brief, and once in a while something out in the dark answers it. A red ribbon knotted tight on one wrist that he checks without seeming to, beads on the other. There's a stalk of hay stuck in his long black hair he hasn't noticed yet, or noticed long ago and kept. Don't be the one to mention it.</p>
       <p>He's friendly, in his way, and that's the part that unsettles people. He shares his food, points you down the right road, laughs easily and means it. But the yellow eyes are on you the whole time: not cruel, just the way a thing watches when it's patient and in no particular hurry and a little hungry. When the hunger runs low the grin goes with it, and what's left gets its arms around the biggest thing in the room and does not let go. Afterward he's himself again, picking his teeth with the bone, apologetic in the vague way of someone who wasn't quite home for it.</p>
       <p>The rest (what he is, whose voice the whistle calls, why the ribbon matters) he'll tell you when he's ready. Or he won't, and you'll travel a long way together wondering, and that's rather how he prefers it.</p>
     </div>
@@ -1925,9 +1925,9 @@
       } else if (target === '' || target === '.') {
         line('<span class="vio">achievements/</span>  <span class="vio">career/</span>  <span class="vio">security/</span>  <span class="vio">games/</span>  <span class="vio">snag/</span>  <span class="vio">smiles/</span>  <span class="vio">dnd/</span>  <span class="vio">youtube/</span>  about.txt  contact.txt  me.jpg  <span class="dim">.secret</span>');
       } else if (target === 'snag') {
-        line('backstory.txt  sheet.txt  bone  whistle  ribbon  arrow');
+        line('backstory.txt  sheet.txt  bone  whistle  ribbon  hay');
       } else if (target === 'snag -la' || target === 'snag -a') {
-        line('<span class="vio">.</span>  <span class="vio">..</span>  <span class="dim">.truth</span>  backstory.txt  sheet.txt  bone  whistle  ribbon  arrow');
+        line('<span class="vio">.</span>  <span class="vio">..</span>  <span class="dim">.truth</span>  backstory.txt  sheet.txt  bone  whistle  ribbon  hay');
       } else if (target === '.old_websites') {
         line('<span class="dim">total 5 · last modified 2004</span>');
         line('index.htm  under_construction.gif  guestbook.cgi  visitor_counter.txt  <span class="vio">frames/</span>');
@@ -1952,7 +1952,7 @@
       else if (f === 'snag/bone') line('<span class="dim">tap. tap. tap.</span> He\'s thinking.');
       else if (f === 'snag/whistle') COMMANDS.whistle();
       else if (f === 'snag/ribbon') line('Knotted tight. He checks it without seeming to. <span class="dim">Why it matters: not yet.</span>');
-      else if (f === 'snag/arrow') line('You were told not to mention it.', 'err');
+      else if (f === 'snag/hay') line('You were told not to mention it.', 'err');
       else if (f === 'snag/.truth') lines(['<span class="dim">-- the one story he never tells --</span>', 'Somebody killed him and dumped him in a mass grave while a plague did the covering-up.', 'He turned out too stubborn to stay dead.', 'He doesn\'t remember their faces. He remembers being angry about it.']);
       else if (f === '.secret') line('<span class="ok">↑ ↑ ↓ ↓ ← → ← → b a</span>');
       else if (f === '.bash_history') lines(['nmap -sC -sV spire.local', 'hydra -l solarion -P rockyou.txt spire.local ssh', 'echo "petunias" &gt; whale.txt', 'sudo make me-a-sandwich', 'stratagus -d ~/wc1-scourge', 'corwin of amber', '<span class="dim">rm -rf /order-of-the-static-light</span>']);
@@ -1971,7 +1971,7 @@
     },
     snag: function () {
       lines([
-        '<span class="warn">Snag</span>  · Grave Ghoul · Barbarian 3 / Fighter 4 (Battle Master)',
+        '<span class="warn">Snag</span>  · Grave Ghoul · Barbarian 3 (Path of the Zealot) / Fighter 4 (Battle Master)',
         'grappler · rage reflavored as bloodlust · Skill Expert (Athletics)',
         '<span class="dim">he was found. he wandered in. he crawled up out of cold ground. pick one.</span>'
       ]);
