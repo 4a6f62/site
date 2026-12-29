@@ -886,19 +886,21 @@
   /* ---------- easter eggs ---------- */
   .peek {
     position: fixed;
-    right: 16px;
-    bottom: -220px;
-    width: 110px;
+    right: 20px;
+    bottom: 0;
     z-index: 50;
-    transition: bottom .45s cubic-bezier(.3,1.6,.5,1);
+    transform: translateY(110%);
+    transition: transform .45s cubic-bezier(.3,1.5,.5,1);
     pointer-events: none;
   }
-  .peek.show { bottom: -30px; }
-  .peek img { width: 100%; height: auto; display: block; }
+  .peek.show { transform: translateY(0); }
+  .peek img { height: 140px; width: auto; display: block; filter: drop-shadow(0 -2px 6px rgba(0,0,0,.35)); }
+  @media (max-width: 600px) { .peek img { height: 110px; } }
   .peek .say {
     position: absolute;
     bottom: 100%;
-    right: 40px;
+    left: 50%;
+    transform: translateX(-50%);
     font-family: 'JetBrains Mono', monospace;
     font-weight: 700;
     font-size: 16px;
@@ -907,7 +909,7 @@
     padding: 4px 10px;
     border-radius: 4px;
     white-space: nowrap;
-    margin-bottom: -40px;
+    margin-bottom: 6px;
   }
   .butterfly {
     position: fixed;
@@ -1430,7 +1432,7 @@
 
 <div class="peek" id="peek" aria-hidden="true">
   <span class="say" id="peekSay">MYAAH!</span>
-  <img src="/assets/smiles-token.png" alt="" width="256" height="256" id="peekImg">
+  <img src="/assets/smiles-peek.webp" alt="" width="285" height="250" id="peekImg">
 </div>
 
 <script>
@@ -1749,7 +1751,7 @@
   var peekImg = $('#peekImg'), peekSay = $('#peekSay');
   function myaah(who) {
     var snag = who === 'snag';
-    peekImg.src = snag ? '/assets/snag-token.png' : '/assets/smiles-token.png';
+    peekImg.src = snag ? '/assets/snag-peek.webp' : '/assets/smiles-peek.webp';
     peekSay.textContent = snag ? '*sniff*' : 'MYAAH!';
     peek.classList.add('show');
     clearTimeout(peekTimer);
